@@ -653,49 +653,15 @@ footer {
         </div>
       </article>
 
-      <article class="project">
-        <div class="project-top">
-          <div class="project-icon">🖨️</div>
-          <span class="project-number">PROJECT / 06</span>
-        </div>
-        <h3>LAN Print Server</h3>
-        <p>
-          A PHP-based printing solution that lets devices
-          on a local network print using a USB-connected
-          Canon G1010 printer.
-        </p>
-        <div class="tags">
-          <span class="tag">PHP</span>
-          <span class="tag">Networking</span>
-          <span class="tag">LAN</span>
-        </div>
-      </article>
+     
 
-   
-<article class="project">
-  <div class="project-top">
-    <div class="project-icon">🖨️</div>
-    <span class="project-number">PROJECT / 07</span>
-  </div>
-  <h3>Auto Print System</h3>
-  <p>
-    A Windows desktop application built with C# and Windows Forms
-    for automating document printing and managing print operations.
-  </p>
-  <div class="tags">
-    <span class="tag">C#</span>
-    <span class="tag">Windows Forms</span>
-    <span class="tag">.NET</span>
-    <span class="tag">Printing</span>
-     <span class="tag">PHP</span>
-  </div>
-</article>
+  
 
 
 <article class="project featured">
   <div class="project-top">
     <div class="project-icon">📢</div>
-    <span class="project-number">PROJECT / 08</span>
+    <span class="project-number">PROJECT / 06</span>
   </div>
   <h3>Submit – Community Feedback System</h3>
   <p>
@@ -717,7 +683,7 @@ footer {
 <article class="project">
   <div class="project-top">
     <div class="project-icon">🩺</div>
-    <span class="project-number">PROJECT / 09</span>
+    <span class="project-number">PROJECT / 07</span>
   </div>
   <h3>SMC – Student Medical Records System</h3>
   <p>
@@ -737,7 +703,7 @@ footer {
 <article class="project">
   <div class="project-top">
     <div class="project-icon">🛡️</div>
-    <span class="project-number">PROJECT / 10</span>
+    <span class="project-number">PROJECT / 08</span>
   </div>
   <h3>Windows Network Monitor</h3>
   <p>
@@ -757,7 +723,7 @@ footer {
 <article class="project">
   <div class="project-top">
     <div class="project-icon">🏋️</div>
-    <span class="project-number">PROJECT / 11</span>
+    <span class="project-number">PROJECT / 09</span>
   </div>
   <h3>EPR – Exercise Progress Report</h3>
   <p>
